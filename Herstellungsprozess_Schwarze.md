@@ -1,6 +1,6 @@
 # Herstellungsprozess Schwarze
 
-## Firmware flashen
+## Bootloader flashen
 ![Stick](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/flashen1.jpg)
 ![Stick am Board](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/flashen2.jpg)
 
