@@ -22,5 +22,6 @@
 ## Fertig
 ![Stick](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/fertig.jpg)
 ![Stick am Board](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/flach.jpg)
+![Stick am Board](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/komplett.jpg)
 
-Copyright (C) 2018 Jörg Riechardt
+Copyright (C) 2019 Jörg Riechardt
