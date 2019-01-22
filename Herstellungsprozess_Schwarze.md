@@ -8,7 +8,7 @@
 ![Stick](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/pins_einloeten1.jpg)
 ![Stick am Board](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/pins_einloeten2.jpg)
 
-## Erweitertungsplatine anlöten
+## Erweiterungsplatine anlöten
 ![Stick](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/platine1.jpg)
 ![Stick am Board](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/platine2.jpg)
 
