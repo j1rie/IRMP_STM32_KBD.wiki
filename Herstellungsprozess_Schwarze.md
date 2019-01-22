@@ -1,0 +1,26 @@
+# Herstellungsprozess Schwarze
+
+## Firmware flashen
+![Stick](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/flashen1.jpg)
+![Stick am Board](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/flashen2.jpg)
+
+## Pins einlöten
+![Stick](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/pins_einlöten1.jpg)
+![Stick am Board](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/pins_einlöten2.jpg)
+
+## Erweitertungsplatine anlöten
+![Stick](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/platine1.jpg)
+![Stick am Board](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/platine2.jpg)
+
+## Widerstand einlöten
+![Stick](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/widerstand.jpg)
+
+## Pins und BOOT0 einlöten
+![Stick](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/pins+boot0.jpg)
+![Stick am Board](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/pins+boot0+tsop-boards.jpg)
+
+## Fertig
+![Stick](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/fertig.jpg)
+![Stick am Board](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/flach.jpg)
+
+Copyright (C) 2018 Jörg Riechardt
