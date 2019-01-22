@@ -5,8 +5,8 @@
 ![Stick am Board](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/flashen2.jpg)
 
 ## Pins einlöten
-![Stick](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/pins_einlöten1.jpg)
-![Stick am Board](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/pins_einlöten2.jpg)
+![Stick](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/pins_einloeten1.jpg)
+![Stick am Board](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/pins_einloeten2.jpg)
 
 ## Erweitertungsplatine anlöten
 ![Stick](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/platine1.jpg)
