@@ -27,5 +27,6 @@
 ## Anschliessen
 ![Stick](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/board+powersw.jpg)
 ![Stick am Board](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/eingeschleift.jpg)
+![Stick am Board](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/eingeschleift2.jpg)
 
 Copyright (C) 2019 Jörg Riechardt
