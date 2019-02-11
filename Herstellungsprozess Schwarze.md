@@ -1,31 +1,37 @@
 # Herstellungsprozess Schwarze
 
 ## Bootloader flashen
-![Stick](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/flashen1.jpg)
-![Stick am Board](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/flashen2.jpg)
+![flashen1](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/flashen1.jpg)
+![flashen2](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/flashen2.jpg)
+![St-Link_Utility_1](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/St-Link_Utility_1.jpg)
+![St-Link_Utility_2](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/St-Link_Utility_2.jpg)
+![St-Link_Utility_3](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/St-Link_Utility_3.jpg)
 
 ## Pins einlöten
-![Stick](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/pins_einloeten1.jpg)
-![Stick am Board](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/pins_einloeten2.jpg)
+![pins_einloeten1](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/pins_einloeten1.jpg)
+![pins_einloeten2](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/pins_einloeten2.jpg)
 
 ## Erweiterungsplatine anlöten
-![Stick](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/platine1.jpg)
-![Stick am Board](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/platine2.jpg)
+![platine1](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/platine1.jpg)
+![platine2](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/platine2.jpg)
 
 ## Widerstand einlöten
-![Stick](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/widerstand.jpg)
+![widerstand](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/widerstand.jpg)
 
 ## Pins und BOOT0 einlöten
-![Stick](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/pins+boot0.jpg)
-![Stick am Board](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/pins+boot0+tsop-boards.jpg)
+![pins+boot0](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/pins+boot0.jpg)
+![pins+boot0+tsop-boards](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/pins+boot0+tsop-boards.jpg)
+
+## Einfacheres Bootloader flashen
+![flashen3](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/flashen3.jpg)
 
 ## Fertig
-![Stick](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/fertig.jpg)
-![Stick am Board](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/flach.jpg)
-![Stick am Board](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/komplett.jpg)
+![fertig](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/fertig.jpg)
+![flach](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/flach.jpg)
+![komplett](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/komplett.jpg)
 
 ## Anschliessen
-![Stick](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/board+powersw.jpg)
-![Stick am Board](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/eingeschleift.jpg)
+![board+powersw](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/board+powersw.jpg)
+![eingeschleift](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/eingeschleift.jpg)
 
 Copyright (C) 2019 Jörg Riechardt
