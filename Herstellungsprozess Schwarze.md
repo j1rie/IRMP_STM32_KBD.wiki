@@ -6,7 +6,7 @@
 ![St-Link_Utility_1](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/St-Link_Utility_1.jpg)
 ![St-Link_Utility_2](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/St-Link_Utility_2.jpg)
 ![St-Link_Utility_3](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/St-Link_Utility_3.jpg)
-![flashen3](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/flashen3.jpg)
+![flashen4](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/flashen4.jpg)
 
 ## Pins einlöten
 ![pins_einloeten1](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/pins_einloeten1.jpg)
