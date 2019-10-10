@@ -10,7 +10,7 @@
 ## Firmware flashen
 ![flashen4](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/flashen4.jpg)
 
-## Pins einlöten
+## Pins einlöten, Schalter entfernen
 ![pins_einloeten1](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/pins_einloeten1.jpg)
 ![pins_einloeten2](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/pins_einloeten2.jpg)
 
