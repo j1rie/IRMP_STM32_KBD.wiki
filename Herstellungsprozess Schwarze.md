@@ -37,4 +37,8 @@
 ![board+powersw](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/board+powersw.jpg)
 ![eingeschleift](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/eingeschleift.jpg)
 
-Copyright (C) 2019 Jörg Riechardt
+## Mit Optokoppler
+![runterdruecken](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/runterdruecken.jpg)
+![komplett2](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/komplett2.jpg)
+
+Copyright (C) 2020 Jörg Riechardt
