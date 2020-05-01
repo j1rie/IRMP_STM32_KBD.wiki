@@ -41,4 +41,8 @@
 ![runterdruecken](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/runterdruecken.jpg)
 ![komplett2](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/komplett2.jpg)
 
+## TSOP Boards
+![TSOP Boards 1](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/TB1.jpg)
+![TSOP Boards 2](https://raw.githubusercontent.com/wiki/j1rie/IRMP_STM32_KBD/images/TB4.jpg)
+
 Copyright (C) 2020 Jörg Riechardt
